@@ -1,0 +1,13 @@
+{
+  "appId": "cn.zhengkao.app",
+  "appName": "新思想政考通",
+  "webDir": "app",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}

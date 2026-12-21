@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F1E7">
+<title>新思想政考通 · 学位政治刷题</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <main id="view"></main>
+  <nav id="tabbar" aria-label="底部导航"></nav>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<!-- 页内确认弹窗（替代 window.confirm，预览面板 / WebView 里也能用） -->
+<div id="cfMask" class="cf-mask" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="cf-card">
+    <div class="cf-title" id="cfTitle">请确认</div>
+    <div class="cf-msg" id="cfMsg"></div>
+    <div class="cf-btns">
+      <button type="button" class="btn btn-ghost" id="cfCancel">取消</button>
+      <button type="button" class="btn btn-red" id="cfOk">确定</button>
+    </div>
+  </div>
+</div>
+<!-- 印章符号（及第 / 待及第，文字居中） -->
+<svg style="display:none" aria-hidden="true">
+  <symbol id="seal-jidi" viewBox="0 0 100 100">
+    <g fill="none" stroke="currentColor">
+      <rect x="7" y="7" width="86" height="86" rx="16" stroke-width="6"/>
+      <rect x="16" y="16" width="68" height="68" rx="9" stroke-width="1.8" opacity=".55"/>
+    </g>
+    <text x="50" y="44.8" text-anchor="middle" font-family="Songti SC,STSong,SimSun,serif" font-weight="900" font-size="32" fill="currentColor">及</text>
+    <text x="50" y="78.8" text-anchor="middle" font-family="Songti SC,STSong,SimSun,serif" font-weight="900" font-size="32" fill="currentColor">第</text>
+  </symbol>
+  <symbol id="seal-dai" viewBox="0 0 100 100">
+    <g fill="none" stroke="currentColor">
+      <rect x="7" y="7" width="86" height="86" rx="16" stroke-width="5.4"/>
+      <rect x="16" y="16" width="68" height="68" rx="9" stroke-width="1.6" opacity=".45"/>
+    </g>
+    <text x="50" y="35.6" text-anchor="middle" font-family="Songti SC,STSong,SimSun,serif" font-weight="900" font-size="22" fill="currentColor">待</text>
+    <text x="50" y="58.1" text-anchor="middle" font-family="Songti SC,STSong,SimSun,serif" font-weight="900" font-size="22" fill="currentColor">及</text>
+    <text x="50" y="80.6" text-anchor="middle" font-family="Songti SC,STSong,SimSun,serif" font-weight="900" font-size="22" fill="currentColor">第</text>
+  </symbol>
+</svg>
+<script src="config.js"></script>
+<script src="bank.pack.js"></script>
+<script src="sound.js"></script>
+<script src="store.js"></script>
+<script src="secure.js"></script>
+<script src="act.js"></script>
+<script src="shu.js"></script>
+<script src="session.js"></script>
+<script src="poster.js"></script>
+<script src="exam.js"></script>
+<script src="more.js"></script>
+<script src="update.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+# 构建产物 / 依赖
+node_modules/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/gradle/wrapper/gradle-wrapper.jar
+android/capacitor-cordova-android-plugins/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/app/src/main/res/xml/config.xml
+
+# 本机发布 / 私密材料（绝不提交）
+keystore/
+*.p12
+*.jks
+*.keystore
+seller/
+data/
+reports/
+tools/
+preview/
+source/
+dist/
+brand/
+assets/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+*.iml
+.idea/

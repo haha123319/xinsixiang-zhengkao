@@ -1,0 +1,16 @@
+{
+  "name": "xinsixiang-zhengkao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "新思想政考通 · 学位政治刷题（离线加密题库）",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1"
+  }
+}
